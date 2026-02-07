@@ -1,0 +1,7 @@
+{
+  "model": "openrouter/stepfun/step-3.5-flash:free",
+  "api_key_env_var": "OPENROUTER_API_KEY",
+  "books": [
+    {"name": "Middlemarch", "file": "books/middlemarch.txt"}
+  ]
+}
