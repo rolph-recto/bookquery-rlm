@@ -5,12 +5,9 @@ import logging
 import os
 from pathlib import Path
 
-logging.getLogger("dspy.primitives.python_interpreter").setLevel(logging.ERROR)
-
 import discord
 import dspy
 from dotenv import load_dotenv
-
 
 def create_lm(args):
     with open(args.config) as f:
